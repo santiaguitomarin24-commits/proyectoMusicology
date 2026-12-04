@@ -1,6 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
 
 
+*{
+    margin: 0px;  
+    padding: 0px;  
+    box-sizing: border-box;  
+}
+
 
 body{
 
@@ -17,17 +23,32 @@ h1{
 }
 
 
-
-
 :root {
-
- color: 
- gris oscuro #303030
- Naranja vibrante #ff6309
- blanco #ffffff
- Gris claro #e0e0e0
-
-
+ --grisoscuro: #303030;
+ --Naranjavibrante: #ff6309;
+ --blanco: #ffffff;
+--Grisclaro: #e0e0e0;
 
 }
 
+header{
+
+    background-color: var(--grisoscuro);
+    padding: 15px 40px;
+    
+
+    display: flex;
+    align-items: center;    
+    justify-content: space-between;
+}
+
+.logo img{
+
+width: 100px;
+
+}
+
+.lupa{
+
+    width: 25px;
+}
