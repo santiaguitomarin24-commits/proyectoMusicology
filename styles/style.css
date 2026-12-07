@@ -81,10 +81,11 @@ width: 100px;
     background-color: var(--Naranjavibrante);
     font-family: 'Oswald' , sans-serif;
     text-decoration: none;
+    font-size: 20px;
 
     padding: 12px 50px;
 
-border-radius: 3px;
+
 }
 
 .hero-content h1{
@@ -105,4 +106,127 @@ line-height: 1.2;
 
 margin-bottom: 25px;
 
+}
+
+.dance-tour{
+
+    background-color: var(--Naranjavibrante);
+    padding: 60px 20px;
+
+h2{
+
+    font-size: 45px;
+
+}
+
+p{
+
+
+    font-size: 20px;
+}
+}
+
+.dance-tour h3{
+
+    color: var(--blanco);
+    font-family: 'Oswald' sans-serif;
+
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 45px;
+    
+}
+
+.dance-tour  p{
+
+    color: var(--blanco);
+max-width: 600px;
+margin: 0 auto;
+text-align: center;
+
+}
+
+.dance-tour {
+    background-color: var(--Naranjavibrante);
+
+    color: var(--blanco);
+
+    padding: 60px 20px;
+
+    text-align: center;
+}
+
+.dance-tour h3 {
+    font-family: 'Oswald', sans-serif;
+
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+
+.tour-description {
+    max-width: 600px;
+
+    margin: 0 auto;
+
+    text-align: center;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+}
+
+
+.cards-container {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 70px;
+
+    margin-top: 70px;
+
+    
+}
+
+
+.tour-card {
+    width: 300px;
+
+    background-color: var(--grisoscuro);
+}
+
+
+
+.tour-card img {
+    width: 100%;
+
+    display: block;
+}
+
+
+.card-info {
+    background-color: var(--grisoscuro);
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+
+.card-info h3 {
+    font-family: 'Oswald', sans-serif;
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+}
+
+
+.card-info p {
+    font-size: 14px;
+
+    line-height: 1.5;
 }
